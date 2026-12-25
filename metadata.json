@@ -1,0 +1,8 @@
+{
+  "name": "Remix Family Claim Helper",
+  "description": "Prepare Today. Protect Tomorrow. Organize family financial assets before an emergency and discover and claim assets after a loss.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
