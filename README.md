@@ -134,4 +134,5 @@ Development: Hackathon Project
 
 ---
 
-Prepare Today. Protect Tomorrow.
+Prepare Today. Protect Tomorrow.<img width="1382" height="835" alt="Screenshot 2026-12-26 010414" src="https://github.com/user-attachments/assets/e1de1a12-3ab7-4ff3-961c-66ba84cb90e9" />
+
